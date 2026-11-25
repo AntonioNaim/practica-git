@@ -1,3 +1,4 @@
 Version 1: base en HEAD
 Version 2: en staging area
 Version 3: en working directory
+Nueva linea de prueba
