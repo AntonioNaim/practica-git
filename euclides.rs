@@ -4,9 +4,9 @@ fn main(){
 }
 fn mcd(mut a:i32,mut b:i32)->(i32,i32){
     while b != 0 {
-    let temp = b;
+    let algo = b;
     b = a % b;
-    a = temp;
+    a = algo;
     }
     a.abs()
 }
