@@ -8,6 +8,5 @@ fn mcd(mut a:i32,mut b:i32)-> i32 {
         let t = b;
         b = a % b;
         a = t;
-    }
     a.abs() 
 }
